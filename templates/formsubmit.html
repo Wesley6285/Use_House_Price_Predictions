@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="{{url_for('static',filename='styles.css')}}" />
+    <title>Call Back Soon</title>
+</head>
+<body>
+    <style>
+  h1,
+  h2 {
+    text-align: center;
+    color: rgb(220, 228, 220);
+    text-shadow: 3px 0px 5px rgb(244, 246, 244);
+  }
+  body {
+    background-color: #2d2da7;
+  }
+</style>
+<h1>Form Register Successfully</h1>
+<h2>{{support}}</h2>
+<table border=4 color:lightblue>
+  <tr>
+    <th>Name</th>
+    <td>{{name}}</td>
+  </tr>
+  <tr>
+    <th>Email</th>
+    <td>{{email}}</td>
+  </tr>
+</table>
+<h1>{{acknowlegement}}</h1>
+</body>
+</html>

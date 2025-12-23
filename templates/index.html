@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{%block title%}Welcome {%endblock title%}</title>
+    <link rel="stylesheet" href="{{url_for('static',filename='styles.css')}}" />
+  </head>
+  <body>
+    <h1><a href="{{url_for('main.landingpage')}}">Thanks for Contact Us</a></h1>
+    <h2>{{form}}</h2>
+    <h3>{{callback}}</h3>
+    <div class="conatiner">
+      <form>
+        <label>
+          Name *
+          <input type="text" name="name" autocomplete="disable" required />
+        </label>
+        <label>
+          Email *
+          <input type="text" name="email" autocomplete="disable" required />
+        </label>
+        <label>
+          Work Type *
+            <select name="salary_type" id="" required>
+            <option>Select</option>
+            <option>Salaried</option>
+            <option>Self Employed</option>
+            <option>Others</option>
+            </select>
+        </label>
+        <label><br>
+          Salary Per Annum *
+          <select name="salary" id="" required>
+            <option>Select</option>
+            <option>below 5LPA</option>
+            <option>5LPA - 15LPA</option>
+            <option>15LPA 45LPA</option>
+            <option>Above 45LPA</option>
+          </select>
+        </label>
+        <label>
+          Location *
+          <input type="text" name="location" autocomplete="disable" required />
+        </label>
+        <label>
+          Loan required *
+          <select name="loanamount" id="" required>
+            <option>Select</option>
+            <option>15L- 30L</option>
+            <option>30L- 50L</option>
+            <option>50L- 75L</option>
+            <option>Above 75L</option>
+          </select>
+        </label>
+        <div class="btnalign">
+          <button
+            class="btc"
+            formmethod="post"
+            formaction="{{url_for('main.reset_form')}}"
+            type="reset"
+          >
+            Reset Form
+          </button>
+          <button
+            class="btn"
+            formmethod="post"
+            formaction="{{url_for('main.form_submit')}}"
+          >
+            Click to submit
+          </button>
+        </div>
+      </form>
+    </div>
+    <main>{%block content%} {%endblock content%}</main>
+  </body>
+</html>

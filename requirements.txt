@@ -1,0 +1,5 @@
+flask
+python-dotenv
+sqlAlchemy
+flask_sqlalchemy
+pymysql

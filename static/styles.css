@@ -1,0 +1,107 @@
+* {
+    font-family: Arial, Helvetica, sans-serif;
+    letter-spacing: 1px;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: aliceblue;
+}
+
+h1 {
+    text-align: center;
+    color: rgb(11, 11, 166);
+    text-shadow: 0px 0px 6px rgb(11, 11, 166);
+}
+
+h2,
+h3 {
+    text-align: center;
+    color: green;
+}
+
+a {
+    text-decoration: none;
+}
+
+input {
+    width: 300px;
+    height: 40px;
+    border-radius: 10px;
+    border: none;
+    box-shadow: 0px 0px 6px 0px rgb(11, 11, 166);
+    font-size: 18px;
+    letter-spacing: 1px;
+}
+
+table {
+    margin: auto;
+    margin-top: 50px;
+    width: 50%;
+    border: 2px solid black;
+    border-radius: 10px;
+    padding: 20px;
+    background-color: white;
+}
+
+td {
+    font-size: 20px;
+    font-weight: bold;
+    width: 50%;
+}
+
+th {
+    background-color: red;
+    width: 50%;
+}
+
+select {
+    border-radius: 10px;
+    max-width: 100%;
+    appearance: none;
+    padding: 10px;
+}
+
+label {
+    font-size: 16px;
+    font-weight: bolder;
+    color: rgb(11, 11, 166);
+}
+
+.conatiner {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 300px;
+    height: 450px;
+    border-radius: 15px;
+    background-color: white;
+    box-shadow: 0px 0px 10px 0px rgb(11, 11, 166);
+    margin: auto;
+    padding: 30px;
+}
+
+.btnalign {
+    margin-top: 25px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn,
+.btc {
+    max-width: 100%;
+    padding: 10px;
+    height: 45px;
+    border-radius: 10px;
+    text-align: center;
+    border: none;
+    color: white;
+    background-color: red;
+    cursor: pointer;
+    transition: 0s ease-in-out;
+}
+
+.btc {
+    background-color: blue;
+}
